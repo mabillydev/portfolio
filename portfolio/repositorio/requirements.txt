@@ -1,0 +1,5 @@
+# Dependências dos scripts de geração de dados (01_geracao_dados/)
+# As pipelines PySpark rodam dentro do Databricks, que já traz o Spark: não precisam de instalação local.
+pandas>=2.2
+numpy>=1.26
+Faker>=24.0

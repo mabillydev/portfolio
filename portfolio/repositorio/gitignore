@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Dados gerados (podem ser recriados pelos scripts; mantenha só amostras em data_amostra/)
+*.csv
+!data_amostra/*.csv
+
+# Power BI: arquivos binários e cache (versione o formato .pbip)
+*.pbix
+.pbi/
+**/.pbi/
+cache.abf
+
+# Databricks / credenciais
+.databricks/
+*.token
+*.pem
+secrets*
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
