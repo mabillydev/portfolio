@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Mabilly Nascimento</title>
+  <meta name="description" content="Dashboards Power BI e cases de engenharia de dados." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== TOPO ===== -->
+  <header class="topbar">
+    <a class="brand" href="/">
+      <img src="assets/img/logo.png" alt="" onerror="this.style.display='none'" />
+      <span>Mabilly Nascimento</span>
+    </a>
+    <nav>
+      <a class="btn btn-ghost" href="/">Voltar ao site</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <p class="eyebrow">Power BI · Engenharia de Dados</p>
+      <h1>Meu Portfólio</h1>
+      <p class="lead">
+        Dashboards interativos em Power BI e cases de engenharia de dados.
+        Escolha uma aba abaixo e clique em um card para ver os detalhes.
+      </p>
+    </section>
+
+    <!-- ===== ABAS (geradas pelo app.js) ===== -->
+    <div class="tabs" id="tabs" role="tablist"></div>
+
+    <!-- ===== FILTROS (gerados pelo app.js) ===== -->
+    <div class="filters" id="filters"></div>
+
+    <!-- ===== GRADE DE CARDS (gerada pelo app.js) ===== -->
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mabilly Nascimento. Todos os direitos reservados.</p>
+    <a href="/">← Voltar ao início</a>
+  </footer>
+
+  <!-- ===== MODAL (usado por dashboards e cases) ===== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <small id="modal-kicker">Power BI</small>
+          <h2 id="modal-title">Dashboard</h2>
+        </div>
+        <div class="modal-actions">
+          <a id="modal-open" class="btn btn-ghost" href="#" target="_blank" rel="noopener">Abrir no Power BI</a>
+          <button class="btn-close" data-close aria-label="Fechar">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
